@@ -140,7 +140,7 @@
       "description": "红果短剧Hook插件，会员",
       "app_url": "https://apps.apple.com/cn/app/红果短剧-海量热门短剧随心看/id6451407032",
       "icon_url": "https://yjlsx.github.io/features-plugin/icons/hongguoHook-icon.png",
-      "dylib": "https://yjlsx.github.io/features-plugin/downloads/hongguoHook.zip",
+      "dylib": "https://yjlsx.github.io/features-plugin/downloads/hongguo_2.2.11.dylib",
       "section": "Social",
       "size": "162KB",
       "author": "",
