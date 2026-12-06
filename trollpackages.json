@@ -75,12 +75,12 @@
       "screenshots": []
     },
     {
-      "name": "哔哩哔哩净化",
+      "name": "哔哩哔哩",
       "version": "v1.0.0",
       "description": "哔哩哔哩插件",
       "app_url": "https://apps.apple.com/cn/app/哔哩哔哩-弹幕番剧直播高清视频/id736536022?ivk_sa=1024320u",
       "icon_url": "https://yjlsx.github.io/features-plugin/icons/bilibili.png",
-      "dylib": "https://yjlsx.github.io/features-plugin/downloads/bilibiliNoAds_dylib.zip",
+      "dylib": "https://yjlsx.github.io/features-plugin/downloads/bilibili.zip",
       "section": "Social",
       "size": "19982KB",
       "author": "",
@@ -224,6 +224,21 @@
         "updated_at": "2025-11-10 04:23:31",
         "updated_by": ""
     },
+    {
+        "name": "YouTube_YTKACE",
+        "version": "v1.2.0",
+        "description": " ",
+        "app_url": "https:\/\/apps.apple.com\/cn\/app\/youtube\/id544007664",
+        "icon_url": "https://yjlsx.github.io/features-plugin/icons/youtube.png",
+        "dylib": "https://yjlsx.github.io/features-plugin/downloads/YouTube_YTKACE-1.2.0.zip",
+        "section": "Social",
+        "size": "8MB",
+        "author": "dayanch96",
+        "screenshots": [],
+        "updated_at": "2026-12-06 04:23:31",
+        "updated_by": ""
+    },
+
     {
         "name": "Youtube翻译",
         "version": "v1.3",
