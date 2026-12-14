@@ -197,8 +197,8 @@
       "updated_by": "ME"
     },
     {
-        "name": "YTPlus6.0",
-        "version": "v6.0",
+        "name": "YTPlus6.0.1",
+        "version": "v6.0.1",
         "description": "配套插件：YouTube Plus、YouPiP、YTUHD、画质按钮；插件选项都是嵌入到油管设置（视频画质偏好里还有VP9相关设置）；自行TrollFools注入。",
         "app_url": "https:\/\/apps.apple.com\/cn\/app\/youtube\/id544007664",
         "icon_url": "https://yjlsx.github.io/features-plugin/icons/youtube.png",
@@ -232,6 +232,20 @@
         "app_url": "https:\/\/apps.apple.com\/cn\/app\/youtube\/id544007664",
         "icon_url": "https://yjlsx.github.io/features-plugin/icons/youtube.png",
         "dylib": "https://yjlsx.github.io/features-plugin/downloads/YTAI-BilingualCaptions.zip",
+        "section": "Social",
+        "size": "200kb",
+        "author": "dytub",
+        "screenshots": [],
+        "updated_at": "2026-09-10 04:23:31",
+        "updated_by": ""
+    },
+    {
+        "name": "Discord-Astral",
+        "version": "v1.0",
+        "description": "",
+        "app_url": "  ",
+        "icon_url": " ",
+        "dylib": "https://yjlsx.github.io/features-plugin/downloads/Discord-Astral.zip",
         "section": "Social",
         "size": "200kb",
         "author": "dytub",
