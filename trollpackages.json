@@ -402,12 +402,12 @@
         "screenshots": []
     },
     {
-        "name": "TG插件Lead",
+        "name": "TG插件",
         "version": "v2.0",
         "description": "TG插件",
         "app_url": "https:\/\/apps.apple.com\/us\/app\/telegram-messenger\/id686449807",
         "icon_url": "https://yjlsx.github.io/features-plugin/icons/TG.png",
-        "dylib": "https://yjlsx.github.io/features-plugin/downloads/Lead.dylib",
+        "dylib": "https://yjlsx.github.io/features-plugin/downloads/TGM_1.3.4.dylib",
         "section": "Social",
         "size": "9.5MB",
         "author": "",
