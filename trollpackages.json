@@ -259,7 +259,7 @@
         "description": "",
         "app_url": "  ",
         "icon_url": "https://yjlsx.github.io/features-plugin/icons/discord.png",
-        "dylib": "https://yjlsx.github.io/features-plugin/downloads/Distra.zh-Hans",
+        "dylib": "https://yjlsx.github.io/features-plugin/downloads/Distra.zh-Hans.dylib",
         "section": "Social",
         "size": "200kb",
         "author": "dytub",
