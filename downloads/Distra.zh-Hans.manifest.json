@@ -4,510 +4,332 @@
   "source_size": 2929200,
   "output_size": 2929200,
   "source_sha256": "7b370b5db39cc02a16495bd28068cda0c0d7c955afba332ba504ac635cbd110f",
-  "output_sha256": "ec99f8c1082faadb4057b0a3d06bdf14663277372b3173a5ea4970d3fa5982cf",
+  "output_sha256": "2d579f423c8b45ae058129ddb2d32170983a46231ae031c122280df0ac642980",
   "strategy": "fixed-offset UTF-8 replacement with space padding",
   "replacements": [
     {
       "section": "__const bundle",
       "source": "Distra Night",
       "translation": "夜间",
-      "occurrences": 1,
-      "source_bytes": 12,
-      "translation_bytes": 6
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Deep navy with a cyan accent.",
       "translation": "深蓝主题",
-      "occurrences": 1,
-      "source_bytes": 29,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Distra Daylight",
       "translation": "日间",
-      "occurrences": 1,
-      "source_bytes": 15,
-      "translation_bytes": 6
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Warm paper tones with a teal accent.",
       "translation": "暖纸青色",
-      "occurrences": 1,
-      "source_bytes": 36,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Warm charcoal with an orange glow. Has light colours too.",
       "translation": "暖炭灰橙光",
-      "occurrences": 1,
-      "source_bytes": 57,
-      "translation_bytes": 15
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Forest greens, written in Enmity's format.",
       "translation": "森林绿主题",
-      "occurrences": 1,
-      "source_bytes": 42,
-      "translation_bytes": 15
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Soothing pastel theme for the high-spirited!",
       "translation": "粉彩主题",
-      "occurrences": 4,
-      "source_bytes": 44,
-      "translation_bytes": 12
+      "occurrences": 4
     },
     {
       "section": "__const bundle",
       "source": "Could not save deleted message",
       "translation": "保存已删消息",
-      "occurrences": 1,
-      "source_bytes": 30,
-      "translation_bytes": 18
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Could not save edit",
       "translation": "保存编辑",
-      "occurrences": 1,
-      "source_bytes": 19,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Remove from Log",
       "translation": "移出日志",
-      "occurrences": 1,
-      "source_bytes": 15,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Remove from logs",
       "translation": "移出日志",
-      "occurrences": 1,
-      "source_bytes": 16,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Search content or author",
       "translation": "搜索内容作者",
-      "occurrences": 1,
-      "source_bytes": 24,
-      "translation_bytes": 18
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Nothing logged yet",
       "translation": "暂无日志",
-      "occurrences": 1,
-      "source_bytes": 18,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "View logs",
       "translation": "看日志",
-      "occurrences": 1,
-      "source_bytes": 9,
-      "translation_bytes": 9
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Search deleted and edited messages",
       "translation": "搜索已删编辑",
-      "occurrences": 1,
-      "source_bytes": 34,
-      "translation_bytes": 18
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Message Logs",
       "translation": "消息日志",
-      "occurrences": 1,
-      "source_bytes": 12,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Clear all logs",
       "translation": "清空日志",
-      "occurrences": 1,
-      "source_bytes": 14,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Clear all logs?",
       "translation": "清空日志?",
-      "occurrences": 1,
-      "source_bytes": 15,
-      "translation_bytes": 13
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Deleted messages and edit history stored on this device are removed.",
       "translation": "删除设备日志记录",
-      "occurrences": 1,
-      "source_bytes": 68,
-      "translation_bytes": 24
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Deleted messages",
       "translation": "已删消息",
-      "occurrences": 1,
-      "source_bytes": 16,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Save images from deleted messages",
       "translation": "保存已删图片",
-      "occurrences": 1,
-      "source_bytes": 33,
-      "translation_bytes": 18
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Keeps a small greyed-out copy on your device",
       "translation": "保留灰显副本",
-      "occurrences": 1,
-      "source_bytes": 44,
-      "translation_bytes": 18
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Show when it was deleted",
       "translation": "显示删除时刻",
-      "occurrences": 1,
-      "source_bytes": 24,
-      "translation_bytes": 18
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Highlight deleted messages",
       "translation": "突出已删消息",
-      "occurrences": 1,
-      "source_bytes": 26,
-      "translation_bytes": 18
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Keep logs for",
       "translation": "日志保留",
-      "occurrences": 1,
-      "source_bytes": 13,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Days to keep logs",
       "translation": "保留天数",
-      "occurrences": 1,
-      "source_bytes": 17,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Plugin Settings",
       "translation": "插件设置",
-      "occurrences": 1,
-      "source_bytes": 15,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Search plugins",
       "translation": "搜索插件",
-      "occurrences": 1,
-      "source_bytes": 14,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "No matching plugins",
       "translation": "无匹配插件",
-      "occurrences": 1,
-      "source_bytes": 19,
-      "translation_bytes": 15
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Install plugin",
       "translation": "安装插件",
-      "occurrences": 1,
-      "source_bytes": 14,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Legacy plugin",
       "translation": "旧版插件",
-      "occurrences": 1,
-      "source_bytes": 13,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Update automatically",
       "translation": "自动更新",
-      "occurrences": 1,
-      "source_bytes": 20,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Source code",
       "translation": "源代码",
-      "occurrences": 1,
-      "source_bytes": 11,
-      "translation_bytes": 9
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Copy install URL",
       "translation": "复制安装链",
-      "occurrences": 1,
-      "source_bytes": 16,
-      "translation_bytes": 15
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Check for update",
       "translation": "检查更新",
-      "occurrences": 1,
-      "source_bytes": 16,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Plugin is up to date",
       "translation": "插件最新",
-      "occurrences": 1,
-      "source_bytes": 20,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Install from URL",
       "translation": "从URL安装",
-      "occurrences": 1,
-      "source_bytes": 16,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "No plugins yet",
       "translation": "暂无插件",
-      "occurrences": 1,
-      "source_bytes": 14,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Safe mode is active",
       "translation": "安全模式启用",
-      "occurrences": 1,
-      "source_bytes": 19,
-      "translation_bytes": 18
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Exit safe mode and reload",
       "translation": "退出安全模式",
-      "occurrences": 1,
-      "source_bytes": 25,
-      "translation_bytes": 18
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Developer settings",
       "translation": "开发者设置",
-      "occurrences": 1,
-      "source_bytes": 18,
-      "translation_bytes": 15
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Search themes",
       "translation": "搜索主题",
-      "occurrences": 1,
-      "source_bytes": 13,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Install theme",
       "translation": "安装主题",
-      "occurrences": 2,
-      "source_bytes": 13,
-      "translation_bytes": 12
+      "occurrences": 2
     },
     {
       "section": "__const bundle",
       "source": "Add themes",
       "translation": "加主题",
-      "occurrences": 1,
-      "source_bytes": 10,
-      "translation_bytes": 9
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Distra settings",
       "translation": "Distra设置",
-      "occurrences": 1,
-      "source_bytes": 15,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Backup & Restore",
       "translation": "备份恢复",
-      "occurrences": 1,
-      "source_bytes": 16,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Enabled, not running",
       "translation": "已启用未运行",
-      "occurrences": 1,
-      "source_bytes": 20,
-      "translation_bytes": 18
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Open source",
       "translation": "开源",
-      "occurrences": 1,
-      "source_bytes": 11,
-      "translation_bytes": 6
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Open releases",
       "translation": "发布页",
-      "occurrences": 1,
-      "source_bytes": 13,
-      "translation_bytes": 9
+      "occurrences": 1
     },
     {
       "section": "__const bundle",
       "source": "Join a voice channel or call first",
       "translation": "先加入语音频道或通话",
-      "occurrences": 1,
-      "source_bytes": 34,
-      "translation_bytes": 30
+      "occurrences": 1
     },
     {
       "section": "__cstring",
       "source": "Distra Logs",
       "translation": "日志",
-      "occurrences": 1,
-      "source_bytes": 11,
-      "translation_bytes": 6
+      "occurrences": 1
     },
     {
       "section": "__cstring",
       "source": "This launch",
       "translation": "本次",
-      "occurrences": 1,
-      "source_bytes": 11,
-      "translation_bytes": 6
+      "occurrences": 1
     },
     {
       "section": "__cstring",
       "source": "Previous launch",
       "translation": "上次启动",
-      "occurrences": 1,
-      "source_bytes": 15,
-      "translation_bytes": 12
+      "occurrences": 1
     },
     {
       "section": "__cstring",
       "source": "No previous log.",
       "translation": "无上次日志",
-      "occurrences": 1,
-      "source_bytes": 16,
-      "translation_bytes": 15
-    },
-    {
-      "section": "__cstring",
-      "source": "Close",
-      "translation": "关",
-      "occurrences": 1,
-      "source_bytes": 5,
-      "translation_bytes": 3
-    },
-    {
-      "section": "__cstring",
-      "source": "Copy",
-      "translation": "拷",
-      "occurrences": 1,
-      "source_bytes": 4,
-      "translation_bytes": 3
-    },
-    {
-      "section": "__cstring",
-      "source": "Share",
-      "translation": "享",
-      "occurrences": 1,
-      "source_bytes": 5,
-      "translation_bytes": 3
+      "occurrences": 1
     }
-  ],
-  "skipped": {
-    "Logs cleared": {
-      "translation": "日志已清除",
-      "reason": "UTF-8 translation longer than source"
-    },
-    "What to log": {
-      "translation": "日志内容",
-      "reason": "UTF-8 translation longer than source"
-    },
-    "All plugins": {
-      "translation": "全部插件",
-      "reason": "UTF-8 translation longer than source"
-    },
-    "Plugin type": {
-      "translation": "插件类型",
-      "reason": "UTF-8 translation longer than source"
-    },
-    "Last error": {
-      "translation": "上次错误",
-      "reason": "UTF-8 translation longer than source"
-    },
-    "Safe Mode": {
-      "translation": "安全模式",
-      "reason": "UTF-8 translation longer than source"
-    },
-    "Copy link": {
-      "translation": "复制链接",
-      "reason": "UTF-8 translation longer than source"
-    },
-    "Copy theme file": {
-      "translation": "复制主题文件",
-      "reason": "UTF-8 translation longer than source"
-    },
-    "No theme": {
-      "translation": "无主题",
-      "reason": "UTF-8 translation longer than source"
-    },
-    "Voice Stats": {
-      "translation": "语音统计",
-      "reason": "UTF-8 translation longer than source"
-    },
-    "Open Voice Stats": {
-      "translation": "打开语音统计",
-      "reason": "UTF-8 translation longer than source"
-    }
-  }
+  ]
 }
