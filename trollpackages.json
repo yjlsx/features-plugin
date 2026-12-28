@@ -171,12 +171,12 @@
       "screenshots": []
     },
     {
-      "name": "虎牙去广告.zip",
+      "name": "虎牙plus",
       "version": "v10.7.0",
       "description": "虎牙去广告插件",
       "app_url": "https://apps.apple.com/cn/app/虎牙直播-游戏互动直播平台/id871095743",
       "icon_url": "https://yjlsx.github.io/features-plugin/icons/huya.png",
-      "dylib": "https://yjlsx.github.io/features-plugin/downloads/huya10.7.0.zip",
+      "dylib": "https://yjlsx.github.io/features-plugin/downloads/HYPlus.zip",
       "section": "Social",
       "size": "32784KB",
       "author": "",
